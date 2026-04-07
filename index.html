@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>smvera gold - Premium Skincare</title>
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header class="header">
+        <div class="logo-container">
+            <img src="assets/logo.png" alt="smvera gold logo" class="brand-logo" onerror="this.style.display='none';">
+            <div class="logo">smvera gold</div>
+        </div>
+        <div class="header-right">
+            <div class="search-container">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" data-i18n-placeholder="searchPlaceholder" placeholder="Search products...">
+            </div>
+            <div class="lang-switch">
+                <button class="lang-btn active" id="btn-en">EN</button>
+                <span class="lang-sep">|</span>
+                <button class="lang-btn" id="btn-ur">اردو</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero">
+            <h1 class="hero-title" data-i18n="heroTitle">Discover Your Golden Glow</h1>
+            <p class="hero-subtitle" data-i18n="heroSubtitle">Premium Skincare for an Unmatched Radiance</p>
+        </section>
+
+        <section class="products">
+            <div class="product-grid">
+
+
+                <!-- Logo Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/cream.png" alt="smvera gold beauty cream" class="main-img">
+                        <img src="assets/logo.png" alt="smvera gold circular logo" class="overlay-logo">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-i18n="prodLogo1">smvera gold Beauty Cream</h3>
+                        <p class="product-price" data-i18n="price">Rs. 350</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary shop-now"><span data-i18n="shopNow">Shop Now</span></button>
+                            <button class="btn btn-secondary add-to-cart"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="addToCart">Add to cart</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/lotion.png" alt="smvera gold extra glow" class="main-img">
+                        <img src="assets/logo.png" alt="smvera gold circular logo" class="overlay-logo">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-i18n="prodLogo2">smvera gold Extra Glow</h3>
+                        <p class="product-price" data-i18n="price">Rs. 350</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary shop-now"><span data-i18n="shopNow">Shop Now</span></button>
+                            <button class="btn btn-secondary add-to-cart"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="addToCart">Add to cart</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/bleach.png" alt="smvera gold night cream" class="main-img">
+                        <img src="assets/logo.png" alt="smvera gold circular logo" class="overlay-logo">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-i18n="prodLogo3">smvera gold Night Cream</h3>
+                        <p class="product-price" data-i18n="price">Rs. 350</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary shop-now"><span data-i18n="shopNow">Shop Now</span></button>
+                            <button class="btn btn-secondary add-to-cart"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="addToCart">Add to cart</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="assets/face_wash.png" alt="smvera gold face cleanser" class="main-img">
+                        <img src="assets/logo.png" alt="smvera gold circular logo" class="overlay-logo">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-i18n="prodLogo4">smvera gold Face Wash</h3>
+                        <p class="product-price" data-i18n="price">Rs. 350</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary shop-now"><span data-i18n="shopNow">Shop Now</span></button>
+                            <button class="btn btn-secondary add-to-cart"><i class="fa-solid fa-cart-shopping"></i> <span data-i18n="addToCart">Add to cart</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="reviews">
+            <h2 class="section-title" data-i18n="reviewsTitle">Customer Reviews</h2>
+            <div class="review-grid">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="rev1Text">"This cream is absolutely magical! My skin feels so radiant and soft. Highly recommended!"</p>
+                    <h4 class="reviewer-name" data-i18n="rev1Name">- Ayesha Khan</h4>
+                </div>
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="rev2Text">"The face wash is very gentle and cleanses deeply. I love the golden glow it leaves behind."</p>
+                    <h4 class="reviewer-name" data-i18n="rev2Name">- Fatima Malik</h4>
+                </div>
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="rev3Text">"Best body lotion I've ever used. It absorbs quickly and the fragrance is premium and long-lasting."</p>
+                    <h4 class="reviewer-name" data-i18n="rev3Name">- Zainab Ali</h4>
+                </div>
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="rev4Text">"smvera gold bleach gave me an instant glow without any irritation. Excellent results!"</p>
+                    <h4 class="reviewer-name" data-i18n="rev4Name">- Hina Rehman</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2 class="footer-brand">smvera gold</h2>
+            <div class="social-links">
+                <a href="#" class="social-icon" data-tooltip="@smveragold_official"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="social-icon" data-tooltip="@smveragold"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon" data-tooltip="@smveragold_tweets"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://wa.me/923021193482" class="social-icon" data-tooltip="+92 302 1193482"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <div class="contact-info">
+                <p data-i18n="contactUs">Contact Us: +92 302 1193482</p>
+                <div class="footer-payments">
+                    <p class="payments-title" data-i18n="acceptedPayments">Accepted Payment Methods</p>
+                    <div class="payment-icons">
+                        <div class="pay-icon" title="Visa"><i class="fa-brands fa-cc-visa"></i></div>
+                        <div class="pay-icon" title="Meezan Bank"><i class="fa-solid fa-building-columns"></i><span>Meezan</span></div>
+                        <div class="pay-icon" title="JazzCash"><i class="fa-solid fa-mobile-screen"></i><span>JazzCash</span></div>
+                        <div class="pay-icon" title="EasyPaisa"><i class="fa-solid fa-wallet"></i><span>EasyPaisa</span></div>
+                    </div>
+                </div>
+                <p data-i18n="rights">&copy; 2026 smvera gold. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 data-i18n="checkoutTitle">Complete Your Purchase</h2>
+            <div class="order-summary">
+                <div class="summary-item">
+                    <span id="modal-product-name">Product Name</span>
+                    <span id="modal-product-price">Rs. 350</span>
+                </div>
+            </div>
+
+            <div class="checkout-form">
+                <h3 class="modal-section-title" data-i18n="customerInfo">Customer Details</h3>
+                <div class="form-group">
+                    <input type="text" id="cust-name" data-i18n-placeholder="customerName" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="cust-phone" data-i18n-placeholder="phoneNumber" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="cust-address" data-i18n-placeholder="shippingAddress" placeholder="Shipping Address" required></textarea>
+                </div>
+            </div>
+
+            <div class="payment-selection">
+                <h3 class="modal-section-title" data-i18n="paymentMethods">Payment Method</h3>
+                <h4 class="modal-instruction" data-i18n="selectPayment">Select Payment Method</h4>
+                <div class="payment-options">
+                    <div class="pay-option" data-method="visa">
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <span>Visa</span>
+                    </div>
+                    <div class="pay-option" data-method="meezan">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <span>Meezan Bank</span>
+                    </div>
+                    <div class="pay-option" data-method="jazzcash">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <div class="pay-details">
+                            <span>JazzCash</span>
+                            <small>+92 302 1193482</small>
+                        </div>
+                    </div>
+                    <div class="pay-option" data-method="easypaisa">
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>EasyPaisa</span>
+                    </div>
+                </div>
+            </div>
+            <button id="place-order-btn" class="btn btn-primary" disabled>
+                <span data-i18n="placeOrder">Place Order</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Success Message Toast -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span data-i18n="orderSuccess">Order placed successfully!</span>
+    </div>
+
+    <!-- Floating Cart Button -->
+    <div id="floating-cart" class="floating-cart">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cart-count">0</span>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h2 data-i18n="yourCart">Your Shopping Cart</h2>
+            <span class="close-cart">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Items populated by JS -->
+            <div class="empty-msg" data-i18n="cartEmpty">Your cart is currently empty.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-info">
+                <span data-i18n="total">Total</span>
+                <span id="cart-total-price">Rs. 0</span>
+            </div>
+            <div class="cart-actions">
+                <button id="clear-cart-btn" class="btn btn-secondary" data-i18n="clearCart">Clear Cart</button>
+                <button id="cart-checkout-btn" class="btn btn-primary" data-i18n="checkoutBtn">Check Out</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
